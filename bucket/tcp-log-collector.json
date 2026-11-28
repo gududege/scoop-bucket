@@ -1,10 +1,10 @@
 {
-    "version": "0.0.1",
+    "version": "0.0.2",
     "description": "Multi-connection TCP log collector with a native UI and rotating SQLite storage",
     "homepage": "https://github.com/gududege/tcp-log-collector",
     "license": "Unknown",
-    "url": "https://github.com/gududege/tcp-log-collector/releases/download/v0.0.1/tcp-log-collector_0.0.1_windows_amd64.zip",
-    "hash": "9951374a2897c560d46535efe17ca50b612b907092b6d176caf8ccfb9a3cf105",
+    "url": "https://github.com/gududege/tcp-log-collector/releases/download/v0.0.2/tcp-log-collector_0.0.2_windows_amd64.zip",
+    "hash": "4ae1153b597d0648ae932b38b220426a6f9ec56750c998178a618fefbb880840",
     "bin": "tcp-log-collector.exe",
     "shortcuts": [
         [
