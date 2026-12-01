@@ -1,11 +1,11 @@
 {
     "##": "The release bundle ships the app together with its plugins directory.",
-    "version": "0.0.4",
+    "version": "0.0.5",
     "description": "Desktop app for managing and running CLI tools through a plugin-based UI",
     "homepage": "https://github.com/gududege/tool-center",
     "license": "Apache-2.0",
-    "url": "https://github.com/gududege/tool-center/releases/download/v0.0.4/cli-tool-center-windows-amd64.zip",
-    "hash": "2d092f70a042f0e7d55a4e8420929a3e9a4f2707da07696d3230fc7fcefc5880",
+    "url": "https://github.com/gududege/tool-center/releases/download/v0.0.5/cli-tool-center-windows-amd64.zip",
+    "hash": "441a0397f701c4e612d1780e379621a33f131cd1db8c7d2ce9f09737b1875554",
     "bin": "cli-tool-center.exe",
     "shortcuts": [
         [
