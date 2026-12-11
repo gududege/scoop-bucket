@@ -1,5 +1,5 @@
 {
-    "##": "The release bundle ships the app together with its plugins directory.",
+    "##": "settings.json and the data directory (plugins, registry, logs) live next to the executable and are persisted.",
     "version": "0.0.6",
     "description": "Desktop app for managing and running CLI tools through a plugin-based UI",
     "homepage": "https://github.com/gududege/tool-center",
@@ -12,6 +12,11 @@
             "cli-tool-center.exe",
             "CLI Tool Center"
         ]
+    ],
+    "pre_install": "if (!(Test-Path \"$persist_dir\\settings.json\")) { Set-Content -Path \"$dir\\settings.json\" -Value '{}' -NoNewline -Encoding Ascii }",
+    "persist": [
+        "data",
+        "settings.json"
     ],
     "checkver": "github",
     "autoupdate": {
