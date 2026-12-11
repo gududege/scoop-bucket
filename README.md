@@ -45,8 +45,9 @@ enabled for this repository.
 
 ## Notes
 
-- `tool-center`: the `plugins` directory is shipped with the app bundle and is replaced on
-  update. Keep custom plugins outside the Scoop app directory, or back them up before updating.
+- `tool-center`: `settings.json` and the `data` directory (installed plugins, registry snapshots,
+  logs) live next to the executable and are persisted across updates. The release bundle ships no
+  plugins; install them from a registry in the app's Plugins Manager.
 - `tcp-log-collector`: the `data` directory (config, application logs, SQLite databases) is
   persisted across updates.
 - `node-red-portable`: run `node-red` and browse to <http://127.0.0.1:1880/>. Flows and
